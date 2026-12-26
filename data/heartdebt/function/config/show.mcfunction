@@ -1,0 +1,10 @@
+tellraw @s {text:"Настройки HeartDebt (нажмите, чтобы изменить):",color:"gold"}
+tellraw @s [{text:"Максимум сердец: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"max_hearts",value:}'}},{score:{name:"#max_hearts",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Минимум сердец: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"min_hearts",value:}'}},{score:{name:"#min_hearts",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Потеря за смерть: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"hearts_per_death",value:}'}},{score:{name:"#hearts_per_death",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Интервал восстановления, секунд: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"restore_seconds",value:}'}},{score:{name:"#restore_seconds",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Сердец за интервал: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"hearts_per_restore",value:}'}},{score:{name:"#hearts_per_restore",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Сердец за тыквенный пирог: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"hearts_per_pie",value:}'}},{score:{name:"#hearts_per_pie",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Максимум жёлтых сердец (0 — выключить): ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"max_bonus_hearts",value:}'}},{score:{name:"#max_bonus_hearts",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Интервал жёлтого сердца, секунд: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"bonus_seconds",value:}'}},{score:{name:"#bonus_seconds",objective:"hd.config"},color:"yellow"}]
+tellraw @s [{text:"Жёлтых сердец за интервал: ",click_event:{action:"suggest_command",command:'/function heartdebt:config/set {key:"hearts_per_bonus",value:}'}},{score:{name:"#hearts_per_bonus",objective:"hd.config"},color:"yellow"}]
